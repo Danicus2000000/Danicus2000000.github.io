@@ -22,7 +22,7 @@
     "@typescript-eslint/eslint-plugin": "^8.73.0",
     "@typescript-eslint/parser": "^8.72.1",
     "@vitejs/plugin-vue": "^6.0.11",
-    "@vue/compiler-sfc": "^3.5.45",
+    "@vue/compiler-sfc": "^3.5.46",
     "eslint": "^10.15.0",
     "eslint-plugin-vue": "^10.12.1",
     "globals": "^17.14.0",
