@@ -29,7 +29,7 @@
     "typescript": "^6.0.3",
     "vite": "^8.4.4",
     "vue-eslint-parser": "^10.5.1",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
