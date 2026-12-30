@@ -26,7 +26,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.1",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vue-eslint-parser": "^10.5.1",
     "wrangler": "^4.177.0"
